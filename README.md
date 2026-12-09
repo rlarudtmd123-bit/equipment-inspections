@@ -19,6 +19,6 @@
 
 GitHub Pages 소스는 `main` 브랜치의 `/docs`입니다. 데이터베이스 스프레드시트에서 **확장 프로그램 → Apps Script**를 열고 `apps-script/Code.gs`를 저장합니다. 편집기에서 `setup`을 한 번 실행하면 기록과 설정 탭이 생성됩니다.
 
-Apps Script를 웹 앱으로 배포하고 **실행 사용자**를 소유자, **액세스 권한**을 모든 사용자로 지정합니다. API는 접속 키가 맞는 경우에만 데이터를 반환하고 점검을 저장합니다. 발급받은 `/exec` URL을 `docs/config.js`에 지정합니다. Apps Script 코드를 수정한 경우 배포 관리에서 해당 배포를 새 버전으로 갱신합니다.
+Apps Script를 웹 앱으로 배포하고 **실행 사용자**를 소유자, **액세스 권한**을 모든 사용자로 지정합니다. API는 접속 키가 맞는 경우에만 데이터를 반환하고 점검을 저장합니다. 발급받은 `/exec` URL을 `docs/config.js`에 지정합니다. URL을 변경할 때는 브라우저가 최신 설정을 불러오도록 `docs/index.html`에서 `config.js` 주소의 버전도 올립니다. Apps Script 코드를 수정한 경우 배포 관리에서 해당 배포를 새 버전으로 갱신합니다.
 
 QR 인코더는 MIT 라이선스의 [qrcode-generator](https://www.npmjs.com/package/qrcode-generator) 2.0.4입니다. 라이선스 표기는 배포 파일 상단에 포함되어 있습니다.
